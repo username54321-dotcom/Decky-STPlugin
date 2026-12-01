@@ -1,6 +1,10 @@
 {
   "name": "decky-stplugin",
   "version": "0.1.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/username54321-dotcom/Decky-STPlugin.git"
+  },
   "type": "module",
   "scripts": {
     "build": "rollup -c",
